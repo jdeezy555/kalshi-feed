@@ -1,0 +1,4 @@
+node_modules/
+*.log
+data/archive_git_history.*
+data/games/.box-retry-state.json
