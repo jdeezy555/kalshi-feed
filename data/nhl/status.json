@@ -1,0 +1,25 @@
+{
+  "last_run_utc": "2027-01-02T13:08:41.716Z",
+  "mode": "default",
+  "games_total": 7682,
+  "games_by_season": {
+    "2021-22": 1401,
+    "2022-23": 1400,
+    "2023-24": 1400,
+    "2024-25": 1398,
+    "2025-26": 1394,
+    "2026-27": 689
+  },
+  "team_stats_rows": 15294,
+  "goalie_stats_rows": 30586,
+  "kalshi_markets_total": 30096,
+  "kalshi_markets_unmatched": 982,
+  "kalshi_earliest_close_time": "2025-04-20T01:26:26.133863Z",
+  "skater_stats_rows": 275233,
+  "props_rows_total": 202221,
+  "props_by_season": {
+    "2025-26": 104617,
+    "2026-27": 97604
+  },
+  "props_unmatched": 7356
+}
